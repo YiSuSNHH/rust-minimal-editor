@@ -1,0 +1,4 @@
+folder = "Open folder: {0}"
+quick_open = "Ctrl+P: open a file by name"
+new_file = "Ctrl+Alt+N: new Untitled tab"
+recent = "Alt+R: switch to a recently opened folder"

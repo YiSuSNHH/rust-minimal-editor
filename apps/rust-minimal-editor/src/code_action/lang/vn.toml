@@ -1,0 +1,4 @@
+asking = "Đang hỏi server…"
+none = "Không có gợi ý ở đây."
+off = "Chưa bật server cho thư mục này: bấm mục ngôn ngữ ở thanh dưới."
+unsupported = "Gợi ý sửa mới có cho Rust, TypeScript, JavaScript và PHP."

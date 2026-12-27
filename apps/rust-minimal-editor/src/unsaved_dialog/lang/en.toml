@@ -1,0 +1,4 @@
+has_changes = "{0} has unsaved changes."
+save = "Save"
+discard = "Discard"
+cancel = "Cancel"

@@ -1,0 +1,2 @@
+symlink_missing = "symlink points to a missing target"
+no_file_name = "the path has no file name"

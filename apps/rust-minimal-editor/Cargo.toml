@@ -1,0 +1,32 @@
+[package]
+name = "rust-minimal-editor"
+version = "0.1.0"
+license = "MIT"
+edition = "2024"
+description = "A small code editor for Linux: open it and type."
+
+[[bin]]
+name = "rust-minimal-editor"
+path = "src/main.rs"
+
+[dependencies]
+core-config = { path = "../../platform/rust/config" }
+core-helper = { path = "../../platform/rust/helper" }
+yisus-core-entity = { path = "../../platform/rust/entity" }
+yisus-core-i18n = { path = "../../platform/rust/i18n" }
+editor = { path = "../../packages/rust/editor" }
+eframe = { version = "=0.35.0", default-features = false, features = ["default_fonts", "glow", "x11"] }
+egui_extras = { version = "=0.35.0", default-features = false, features = ["svg", "image", "gif", "webp", "file"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp"] }
+pulldown-cmark = { version = "0.13", default-features = false }
+serde_json = "1"
+toml = "0.9"
+toml_edit = "0.25"
+notify = "9.0.1"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

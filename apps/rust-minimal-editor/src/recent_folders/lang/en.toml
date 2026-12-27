@@ -1,0 +1,3 @@
+empty = "No folders yet"
+save_failed = "Could not save folder list: {0}"
+hard_linked = "the file has {0} hard links"

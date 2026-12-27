@@ -1,0 +1,2 @@
+not_found = "không tìm thấy terminal, đặt trong preferences.terminal"
+failed = "không mở được {0}: {1}"

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Rust Minimal Editor
+Comment=Lightweight code and text editor
+Exec=rust-minimal-editor %f
+Icon=rust-minimal-editor
+Terminal=false
+Categories=Utility;TextEditor;
+StartupWMClass=rust-minimal-editor

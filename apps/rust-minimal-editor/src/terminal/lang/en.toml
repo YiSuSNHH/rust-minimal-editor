@@ -1,0 +1,2 @@
+not_found = "no terminal found, set it in preferences.terminal"
+failed = "could not open {0}: {1}"

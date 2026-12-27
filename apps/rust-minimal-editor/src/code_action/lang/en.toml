@@ -1,0 +1,4 @@
+asking = "Asking the server…"
+none = "No fixes here."
+off = "The server is off for this folder: click the language item in the status bar."
+unsupported = "Fixes are available for Rust, TypeScript, JavaScript and PHP only."

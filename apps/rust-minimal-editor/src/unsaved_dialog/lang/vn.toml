@@ -1,0 +1,4 @@
+has_changes = "{0} có thay đổi chưa lưu."
+save = "Lưu"
+discard = "Bỏ thay đổi"
+cancel = "Hủy"

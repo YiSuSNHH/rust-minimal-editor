@@ -1,0 +1,4 @@
+folder = "Thư mục đang mở: {0}"
+quick_open = "Ctrl+P: mở file theo tên"
+new_file = "Ctrl+Alt+N: tạo tab Untitled"
+recent = "Alt+R: đổi sang thư mục đã mở gần đây"

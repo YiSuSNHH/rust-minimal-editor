@@ -1,0 +1,10 @@
+[package]
+name = "core-config"
+version = "0.1.0"
+license = "MIT"
+edition = "2024"
+
+[dependencies]
+core-helper = { path = "../helper" }
+serde = { version = "1", features = ["derive"] }
+toml = "0.9"

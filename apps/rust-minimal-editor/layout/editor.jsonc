@@ -1,0 +1,28 @@
+{
+  // khung
+  "tab_bar":        { "plug": "window.top", "order": 1, "center": "file_view" },
+  "sidebar":        { "plug": "window.left", "order": 1, "open": false, "set": { "width": 230 } },
+  "file_view":      { "plug": "window.center", "order": 1 },
+  "settings":       { "plug": "window.float", "order": 2 },
+  "status_bar":     { "plug": "window.bottom", "order": 1 },   // vẽ trước nên nằm dưới cùng
+  "command_box":    { "plug": "window.bottom", "order": 2 },
+  "unsaved_dialog": { "plug": "window.float", "order": 1 },
+  // sidebar
+  "switcher":       { "plug": "sidebar.top", "order": 1, "set": { "of": "sidebar.body" } },
+  "settings_button":{ "plug": "sidebar.top", "order": 2 },
+  "explorer":       { "plug": "sidebar.body", "order": 1 },
+  "folder_search":  { "plug": "sidebar.body", "order": 2 },
+  // thanh trạng thái
+  "breadcrumb":     { "plug": "status_bar.left", "order": 1 },
+  "notice":         { "plug": "status_bar.left", "order": 2 },
+  "cursor_info":    { "plug": "status_bar.right", "order": 1 },
+  "language_status": { "plug": "status_bar.right", "order": 2 },
+  // ô lệnh
+  "quick_open":     { "plug": "command_box.prompt", "order": 1 },
+  "open_folder":    { "plug": "command_box.prompt", "order": 7 },
+  "recent_folders": { "plug": "command_box.prompt", "order": 2 },
+  "find":           { "plug": "command_box.prompt", "order": 3 },
+  "replace":        { "plug": "command_box.prompt", "order": 4 },
+  "save_as":        { "plug": "command_box.prompt", "order": 5 },
+  "code_action":    { "plug": "command_box.prompt", "order": 6 }
+}

@@ -1,0 +1,3 @@
+empty = "Chưa có thư mục nào"
+save_failed = "Không lưu được danh sách thư mục: {0}"
+hard_linked = "file có {0} liên kết cứng"

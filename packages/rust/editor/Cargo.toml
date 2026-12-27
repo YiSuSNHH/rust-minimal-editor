@@ -1,0 +1,13 @@
+[package]
+name = "editor"
+version = "0.1.0"
+license = "MIT"
+edition = "2024"
+description = "Document, cursor, undo and file save rules for Rust Minimal Editor. No I/O, no terminal."
+
+[dependencies]
+# Tìm trong thư mục: chế độ regex (đã được duyệt).
+regex = "1"
+
+[lints.rust]
+unsafe_code = "forbid"
